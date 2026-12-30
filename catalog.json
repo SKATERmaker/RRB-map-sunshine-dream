@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-29",
+  "maps": [
+    {
+      "id": "Sunshine Dream",
+      "name": "Sunshine Dream",
+      "author": "SKATERmaker",
+      "description": "Sunshine Dream convertido para .rrbmaps.",
+      "category": "Mapa",
+      "sizeMB": 72.56,
+      "version": "1.0",
+      "previewUrl": "",
+      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-map-sunshine-dream/main/maps/Sunshine%20Dream.rrbmaps",
+      "mobileWeight": "muito pesado",
+      "meshes": 4134,
+      "textures": 3462
+    }
+  ]
+}
